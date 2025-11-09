@@ -5,9 +5,6 @@
             <p>
                 #96 Bayanan, City of Bacoor, Cavite
             </p>
-            <div class="copyright">
-                &copy; Copyright <strong><span>Mentor</span></strong>. All Rights Reserved
-            </div>
             <div class="credits">
                 Designed by <a href="mailto:buenaventurablezie@gmail.com">buenaventurablezie@gmail.com</a>
             </div>
