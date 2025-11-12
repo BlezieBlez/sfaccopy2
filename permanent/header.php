@@ -1,6 +1,6 @@
 <header>
     <div class="logo-container">
-        <img src="/sfaccopy/img/sfac_logo.png" alt="Logo" class="logo">
+        <img src="img/sfac_logo.png" alt="Logo" class="logo">
             <!-- Mobile Menu Button (Hamburger Icon) -->
         <button class="menu-toggle" id="menuToggle">
             <i class="fas fa-bars"></i>
